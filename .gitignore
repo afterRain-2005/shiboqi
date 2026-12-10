@@ -1,0 +1,31 @@
+# Quartus build artifacts
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+*.cr.mti
+*.vcd
+*.stp
+*.qws
+*.cdf
+output_file.map
+PLLJ_PLLSPE_INFO.txt
+
+# Keil / IDE artifacts
+.vs/
+Output/
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+
+# ModelSim compile library
+work/
+
+# Vendor SDK and documentation dumps
+**/Source/ti/
+tjcwiki/
+
+# Reference materials (too large, contains >100MB files)
+reference/
